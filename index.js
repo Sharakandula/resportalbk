@@ -1,0 +1,11 @@
+let express=require("express")
+let mongoose=require("mongoose")
+let cors=require("cors")
+const rt = require("./routes/userroutes")
+mongoose.connect("mongodb+srv://sharakandula:shara123@cluster0.scfrrd4.mongodb.net/?appName=Cluster0").then(()=>{
+    app.listen(process.env.PORT||5000)
+})
+let app=express()
+app.use(express.json())
+app.use(cors())
+app.use("/",rt)
